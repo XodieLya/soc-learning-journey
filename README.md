@@ -16,12 +16,28 @@ This repository documents my learning process, technical experiments, notes, and
 
 ## Repository Structure
 
-| Directory | Description |
-|---|---|
-| `linux/` | Linux fundamentals and administration |
-| `networking/` | Networking concepts and experiments |
-| `cybersecurity/` | Defensive security knowledge |
-| `labs/` | Hands-on exercises and investigations |
+<table>
+    <thead>
+      <tr>
+        <th>Direcetory</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a href="./linux/README.md">linux/</a></td>
+        <td>Linux fundamentals and administration</td>
+      </tr>
+      <tr>
+        <td><a href="#">networking/</a></td>
+        <td>Networking concepts and experiments</td>
+      </tr>
+      <tr>
+        <td><a href="#">cybersecurity/</a></td>
+        <td>Defensive security knowledge</td>
+      </tr>
+    </tbody>
+  </table>
 
 ## Progress
 
