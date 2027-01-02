@@ -19,7 +19,7 @@ This repository documents my learning process, technical experiments, notes, and
 <table>
     <thead>
       <tr>
-        <th>Direcetory</th>
+        <th>Directory</th>
         <th>Description</th>
       </tr>
     </thead>
